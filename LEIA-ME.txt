@@ -1,0 +1,11 @@
+Ciclo Saúde Serra - landing page
+
+Ver: abra index.html no navegador (com internet, para carregar a foto e o mapa).
+Publicar: envie o conteúdo desta pasta para qualquer hospedagem estática.
+
+Depois de definir o domínio, no index.html:
+- troque assets/img/og.jpg (og:image) pela URL completa;
+- adicione link canonical e meta og:url.
+
+Trocar a foto: altere o src e o srcset da imagem no bloco hero-photo e o crédito no rodapé.
+Mensagens do WhatsApp: estão no parâmetro text= de cada link wa.me.
